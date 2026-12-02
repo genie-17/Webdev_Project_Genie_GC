@@ -33,7 +33,7 @@ body {
 }
 /* about page*/
 .about-page {
-    background-image: url("1 garage.png");
+    background-image: url("1_garage.png");
     background-color: rgba(244, 216, 140, 0.92);
     background-size: cover;
     background-position: center;
@@ -52,7 +52,7 @@ body {
 
 }
 .contact-page {
-    background-image: url("1 garage.png");
+    background-image: url("1_garage.png");
     background-color: rgba(244, 216, 140, 0.92);
     background-size: cover;
     background-position: center;
